@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Conheça a nossa empresa de rafting, nossa história, guias experientes e as rotas de aventura nas corredeiras.">
-    <meta name="author" content="Patricia Telésforo">
-    <title>Sobre Nós - Empresa de Rafting</title>
+    <meta name="description" content="Entre em contato com a nossa empresa de rafting para tirar dúvidas gerais, fazer perguntas sobre reservas ou enviar sugestões sobre o site.">
+    <meta name="author" content="Patricia Telesforo">
+    <title>Fale Conosco - Empresa de Rafting</title>
     <link rel="stylesheet" href="estilos/rafting.css">
 </head>
 <body>
@@ -20,58 +20,99 @@
     </header>
 
     <main>
-<div class="hero">
-    <h1>Aventuras nas Corredeiras</h1>
-    <article>
-        <img src="imagens/hero.jpg" alt="Aventura de Rafting nas Corredeiras">
-        <p>Nossa missão é proporcionar experiências inesquecíveis de aventura na natureza, unindo adrenalina, trabalho em equipe e respeito ao meio ambiente.</p>
-    </article>
-</div>
-        
-        <section class="historia">
-            <h2>História</h2>
-            <p>Fundada por apaixonados por rios, trilhas e esportes ao ar livre, a nossa empresa nasceu com o propósito de tornar o rafting acessível, seguro e envolvente. Desde os primeiros passeios com pequenos grupos, investimos em equipamentos homologados, capacitação contínua dos condutores e planejamento cuidadoso de cada trecho do rio.</p>
-            <img src="imagens/cliente-feliz.jpg" alt="Cliente feliz após o passeio de rafting">
-            <p>Ao longo dos anos, construímos uma reputação sólida baseada no cuidado com cada participante, desde quem entra em um bote pela primeira vez até remadores mais experientes. Cada rota é monitorada conforme o nível das águas e a estação do ano, garantindo que a emoção da aventura caminhe sempre lado a lado com a tranquilidade de uma operação bem estruturada.</p>
+        <h1>Fale Conosco</h1>
+
+        <section class="informacoes-contato">
+            <h2>Informações da Empresa</h2>
+            <p><strong>Endereço:</strong> Av. das Corredeiras, 450 - Centro, Foz do Iguaçu - PR</p>
+            <p><strong>Telefone:</strong> (45) 3520-0000 / (45) 99999-0000</p>
+            <p><strong>E-mail:</strong> contato@empresaderafting.com.br</p>
+
+            <div class="mapa-container">
+                <iframe
+                    class="mapa-google"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3600.0!2d-54.5882!3d-25.5163!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDMwJzU4LjciUyA1NMKwMzUnMTcuNSJX!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+                    width="600"
+                    height="450"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Mapa de localização da Empresa de Rafting">
+                </iframe>
+            </div>
         </section>
 
-        <section class="aventuras">
-            <h2>A aventura está te esperando!</h2>
+        <section class="formulario-contato">
+            <h2>Envie sua Mensagem</h2>
+            <form action="#" method="post">
+                <div class="campo-form">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+                </div>
 
-            <figure>
-                <img src="imagens/aguas-claras.jpg" alt="Bote de rafting em águas claras">
-                <figcaption>Águas Claras</figcaption>
-            </figure>
-            <p>Trecho com água transparente e boa visibilidade do leito do rio, ideal para ganhar ritmo de remada e apreciar a natureza ao redor.</p>
+                <div class="campo-form">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                </div>
 
-            <figure>
-                <img src="imagens/cachoeira.jpg" alt="Rafting descendo uma cachoeira">
-                <figcaption>Cachoeira</figcaption>
-            </figure>
-            <p>Descida dinâmica com desnível e borrifos intensos, pensada para quem busca emoção e sincronia da equipe na passagem da queda.</p>
+                <fieldset class="grupo-radio">
+                    <legend>Finalidade da Mensagem:</legend>
 
-            <figure>
-                <img src="imagens/canyon.jpg" alt="Bote passando por um cânion estreito">
-                <figcaption>Canyon</figcaption>
-            </figure>
-            <p>Passagem marcante entre paredões de pedra elevados, criando um cenário imponente com fluxo concentrado e atmosfera única.</p>
+                    <label for="consulta-geral">
+                        <input type="radio" id="consulta-geral" name="finalidade" value="Consulta Geral" checked>
+                        Consulta Geral
+                    </label>
 
-            <figure>
-                <img src="imagens/corredeiras.jpg" alt="Remadores enfrentando corredeiras">
-                <figcaption>Corredeiras</figcaption>
-            </figure>
-            <p>Área agitada com ondas e pedras ao longo do percurso, exigindo atenção aos comandos do guia e energia coletiva no bote.</p>
+                    <label for="pergunta-reserva">
+                        <input type="radio" id="pergunta-reserva" name="finalidade" value="Pergunta sobre Reserva">
+                        Pergunta sobre Reserva
+                    </label>
 
-            <figure>
-                <img src="imagens/rio-calmo.jpg" alt="Trecho tranquilo de rio para rafting">
-                <figcaption>Rio Calmo</figcaption>
-            </figure>
-            <p>Momento de fluxo mais suave para recuperar o fôlego, conversar com o grupo e contemplar a paisagem das margens.</p>
+                    <label for="sugestao-site">
+                        <input type="radio" id="sugestao-site" name="finalidade" value="Sugestão de Site">
+                        Sugestão de Site
+                    </label>
+                </fieldset>
+
+                <div class="campo-form">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui" required></textarea>
+                </div>
+
+                <div class="campo-checkbox">
+                    <label for="newsletter">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="sim">
+                        Quero receber a newsletter mensal
+                    </label>
+                </div>
+
+                <button type="submit" class="botao-enviar">Enviar Mensagem</button>
+            </form>
+        </section>
+
+        <section class="equipe">
+            <h2>Nossa Equipe</h2>
+            <div class="perfis-funcionarios">
+                <figure>
+                    <img src="imagens/funcionario-1.jpg" alt="Foto de Lucas Andrade, Guia Chefe de Rafting">
+                    <figcaption>Lucas Andrade — Guia Chefe de Rafting</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="imagens/funcionario-2.jpg" alt="Foto de Mariana Costa, Coordenadora de Reservas">
+                    <figcaption>Mariana Costa — Coordenadora de Reservas</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="imagens/funcionario-3.jpg" alt="Foto de Rafael Rocha, Instrutor de Segurança Fluvial">
+                    <figcaption>Rafael Rocha — Instrutor de Segurança Fluvial</figcaption>
+                </figure>
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Empresa de Rafting. Todos os direitos reservados a Patricia Telésforo.</p>
+        <p>&copy; 2026 Empresa de Rafting. Todos os direitos reservados a Patricia Telesforo.</p>
         <nav class="redes-sociais">
             <a href="https://facebook.com" target="_blank">
                 <img src="imagens/facebook.png" alt="Logotipo do Facebook">
