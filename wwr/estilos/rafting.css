@@ -589,3 +589,21 @@ main h1 {
         overflow-x: auto;
     }
 }
+
+header,
+main,
+footer {
+    max-width: 960px;
+    width: 100%;
+    margin: 0 auto;
+    border-left: 2px solid var(--cor-borda);
+    border-right: 2px solid var(--cor-borda);
+}
+
+header {
+    border-top: 2px solid var(--cor-borda);
+}
+
+footer {
+    border-bottom: 2px solid var(--cor-borda);
+}
