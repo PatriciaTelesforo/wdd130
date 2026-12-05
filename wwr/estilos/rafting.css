@@ -593,24 +593,24 @@ overflow-x: auto;
 header,
 main,
 footer {
-    max-width: 960px !important;
-    width: 100% !important;
-    box-sizing: border-box !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
-    border-left: 4px solid #1e5b8a !important;
-    border-right: 4px solid #1e5b8a !important;
-    padding-left: 20px !important;
-    padding-right: 20px !important;
+    max-width: 960px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-left: auto;
+    margin-right: auto;
+    border-left: 3px solid #1e5b8a;
+    border-right: 3px solid #1e5b8a;
+    padding-left: 16px;
+    padding-right: 16px;
 }
 
 header {
-    border-top: 4px solid #1e5b8a !important;
-    padding-top: 14px !important;
+    border-top: 3px solid #1e5b8a;
+    padding-top: 12px;
 }
 
 footer {
-    border-bottom: 4px solid #1e5b8a !important;
-    padding-bottom: 14px !important;
-    clear: both !important;
+    border-bottom: 3px solid #1e5b8a;
+    padding-bottom: 12px;
+    clear: both;
 }
