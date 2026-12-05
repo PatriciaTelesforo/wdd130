@@ -590,6 +590,9 @@ main h1 {
     }
 }
 
+CSS
+
+
 header,
 main,
 footer {
@@ -613,5 +616,4 @@ footer {
     border-bottom: 4px solid #1e5b8a !important;
     padding-bottom: 14px !important;
     clear: both !important;
-    display: block !important;
 }
