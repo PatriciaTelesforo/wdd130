@@ -596,14 +596,14 @@ footer {
     max-width: 960px;
     width: 100%;
     margin: 0 auto;
-    border-left: 2px solid var(--cor-borda);
-    border-right: 2px solid var(--cor-borda);
+    border-left: 2px solid #1e5b8a;
+    border-right: 2px solid #1e5b8a;
 }
 
 header {
-    border-top: 2px solid var(--cor-borda);
+    border-top: 2px solid #1e5b8a;
 }
 
 footer {
-    border-bottom: 2px solid var(--cor-borda);
+    border-bottom: 2px solid #1e5b8a;
 }
