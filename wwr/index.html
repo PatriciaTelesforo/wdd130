@@ -1,224 +1,90 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Viva uma aventura de rafting com nossa equipe, conheça nossos passeios nas corredeiras e inscreva-se na newsletter.">
+    <meta name="author" content="Patricia Telésforo">
+    <title>Página Inicial - Empresa de Rafting</title>
+    <link rel="stylesheet" href="estilos/rafting.css">
+</head>
+<body>
+    <header>
+        <img src="imagens/logo.png" alt="Logotipo da Empresa de Rafting">
+        <nav>
+            <a href="index.html">Página Inicial</a>
+            <a href="sobre.html">Sobre Nós</a>
+            <a href="passeios.html">Passeios</a>
+            <a href="contato.html">Fale Conosco</a>
+        </nav>
+    </header>
 
-/* Página Inicial: Grade de Destaques (3 colunas) */
-.grade-destaques {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    background-color: var(--cor-superficie);
-    padding: 24px 20px;
-    margin-bottom: 24px;
-    border: 1px solid var(--cor-borda);
-    border-radius: 6px;
-}
+    <main>
+        <div class="hero">
+            <h1>Viva Uma Aventura</h1>
+            <article>
+                <img src="imagens/hero.jpg" alt="Aventura de Rafting nas Corredeiras">
+                <p>Explore rios, corredeiras e paisagens naturais com segurança, trabalho em equipe e guias experientes.</p>
+            </article>
+        </div>
 
-.cartao-destaque {
-    background-color: var(--cor-fundo);
-    border: 1px solid var(--cor-borda);
-    border-radius: 6px;
-    padding: 14px;
-    text-align: center;
-}
+        <section class="grade-destaques">
+            <div class="cartao-destaque">
+                <img src="imagens/aguas-claras.jpg" alt="Trecho de rio com águas claras">
+                <h2>Águas Claras</h2>
+                <p>Percursos tranquilos e de boa visibilidade para ganhar ritmo e curtir a natureza ao redor.</p>
+            </div>
+            <div class="cartao-destaque">
+                <img src="imagens/cachoeira.jpg" alt="Descida de rafting em cachoeira">
+                <h2>Cachoeiras</h2>
+                <p>Descidas com desnível e borrifos intensos para quem busca emoção e sincronia no bote.</p>
+            </div>
+            <div class="cartao-destaque">
+                <img src="imagens/corredeiras.jpg" alt="Equipe atravessando corredeiras">
+                <h2>Corredeiras</h2>
+                <p>Rotas dinâmicas com ondas e pedras, acompanhadas por condutores preparados e equipamentos homologados.</p>
+            </div>
+        </section>
 
-.cartao-destaque img {
-    display: block;
-    width: 100%;
-    height: 160px;
-    object-fit: cover;
-    border-radius: 4px;
-    margin-bottom: 12px;
-}
+        <section class="bloco-editorial">
+            <img src="imagens/canyon.jpg" alt="Bote navegando por um cânion">
+            <div class="caixa-editorial">
+                <h2>Mais do que Apenas a Emoção</h2>
+                <p>Cada saída combina contato direto com o rio, paisagens marcantes e momentos especiais ao ar livre.</p>
+                <a href="passeios.html" class="cta-botao">Conheça os Passeios</a>
+            </div>
+        </section>
 
-.cartao-destaque h2 {
-    font-size: 1.2rem;
-    margin-bottom: 8px;
-}
+        <section class="newsletter">
+            <h2>Receba Nossa Newsletter</h2>
+            <p>Cadastre-se para receber novidades sobre rotas, temporadas e passeios.</p>
+            <form action="#" method="post">
+                <div>
+                    <label for="nome-newsletter">Nome</label>
+                    <input type="text" id="nome-newsletter" name="nome" required>
+                </div>
+                <div>
+                    <label for="email-newsletter">E-mail</label>
+                    <input type="email" id="email-newsletter" name="email" required>
+                </div>
+                <button type="submit">Inscrever-se</button>
+            </form>
+        </section>
+    </main>
 
-.cartao-destaque p {
-    font-size: 0.95rem;
-    margin-bottom: 0;
-}
-
-/* Página Inicial: Bloco Editorial e CTA */
-.bloco-editorial {
-    background-color: var(--cor-superficie);
-    padding: 24px 20px;
-    margin-bottom: 24px;
-    border: 1px solid var(--cor-borda);
-    border-radius: 6px;
-    text-align: center;
-}
-
-.bloco-editorial img {
-    display: block;
-    width: 100%;
-    max-width: 640px;
-    height: 260px;
-    object-fit: cover;
-    margin: 0 auto 16px;
-    border-radius: 6px;
-}
-
-.caixa-editorial {
-    max-width: 640px;
-    margin: 0 auto;
-    padding: 18px;
-    background-color: var(--cor-fundo);
-    border: 1px solid var(--cor-borda);
-    border-radius: 6px;
-}
-
-.cta-botao,
-.cta-secundario {
-    display: inline-block;
-    background-color: var(--cor-primaria);
-    color: var(--cor-texto-claro, #ffffff);
-    text-decoration: none;
-    font-weight: bold;
-    padding: 10px 20px;
-    border-radius: 4px;
-    margin-top: 8px;
-}
-
-.cta-botao:hover,
-.cta-secundario:hover {
-    background-color: #08384d;
-}
-
-/* Página Inicial: Formulário de Newsletter */
-.newsletter {
-    background-color: var(--cor-superficie);
-    padding: 24px 20px;
-    margin-bottom: 24px;
-    border: 1px solid var(--cor-borda);
-    border-radius: 6px;
-}
-
-.newsletter form {
-    display: grid;
-    grid-template-columns: 1fr 1fr auto;
-    gap: 14px;
-    align-items: end;
-    margin-top: 12px;
-}
-
-.newsletter label {
-    display: block;
-    font-weight: bold;
-    margin-bottom: 4px;
-    color: var(--cor-primaria);
-}
-
-.newsletter input {
-    width: 100%;
-    padding: 10px 12px;
-    border: 1px solid #4a5568;
-    border-radius: 4px;
-    font-family: inherit;
-    font-size: 1rem;
-    background-color: #ffffff;
-    color: var(--cor-texto);
-}
-
-.newsletter button {
-    padding: 11px 20px;
-    background-color: var(--cor-primaria);
-    color: #ffffff;
-    border: none;
-    border-radius: 4px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.newsletter button:hover {
-    background-color: #08384d;
-}
-
-/* Página Passeios */
-.hero-passeios {
-    background-color: var(--cor-superficie);
-    padding: 24px 20px;
-    margin-bottom: 24px;
-    border: 1px solid var(--cor-borda);
-    border-radius: 6px;
-    text-align: center;
-}
-
-.lista-passeios {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    margin-bottom: 24px;
-}
-
-.cartao-passeio {
-    background-color: var(--cor-superficie);
-    border: 1px solid var(--cor-borda);
-    border-radius: 6px;
-    overflow: hidden;
-}
-
-.cartao-passeio img {
-    display: block;
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-}
-
-.conteudo-passeio {
-    padding: 16px;
-}
-
-.conteudo-passeio h2 {
-    font-size: 1.2rem;
-    margin-bottom: 8px;
-}
-
-.conteudo-passeio p {
-    margin-bottom: 0;
-    font-size: 0.95rem;
-}
-
-.tabela-passeios {
-    background-color: var(--cor-superficie);
-    padding: 24px 20px;
-    margin-bottom: 24px;
-    border: 1px solid var(--cor-borda);
-    border-radius: 6px;
-}
-
-.tabela-passeios table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 12px;
-}
-
-.tabela-passeios th,
-.tabela-passeios td {
-    border: 1px solid var(--cor-borda);
-    padding: 10px 12px;
-    text-align: left;
-}
-
-.tabela-passeios th {
-    background-color: var(--cor-primaria);
-    color: #ffffff;
-}
-
-/* Responsividade */
-@media (max-width: 768px) {
-    .grade-destaques,
-    .lista-passeios,
-    .newsletter form {
-        grid-template-columns: 1fr;
-    }
-
-    .tabela-passeios table {
-        display: block;
-        overflow-x: auto;
-    }
-}
+    <footer>
+        <p>&copy; 2026 Empresa de Rafting. Todos os direitos reservados a Patricia Telésforo.</p>
+        <nav class="redes-sociais">
+            <a href="https://facebook.com" target="_blank">
+                <img src="imagens/facebook.png" alt="Logotipo do Facebook">
+            </a>
+            <a href="https://instagram.com" target="_blank">
+                <img src="imagens/instagram.png" alt="Logotipo do Instagram">
+            </a>
+            <a href="https://twitter.com" target="_blank">
+                <img src="imagens/twitter.png" alt="Logotipo do Twitter">
+            </a>
+        </nav>
+    </footer>
+</body>
+</html>
