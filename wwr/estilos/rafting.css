@@ -595,15 +595,22 @@ main,
 footer {
     max-width: 960px;
     width: 100%;
-    margin: 0 auto;
-    border-left: 2px solid #1e5b8a;
-    border-right: 2px solid #1e5b8a;
+    box-sizing: border-box;
+    margin-left: auto;
+    margin-right: auto;
+    border-left: 3px solid #1e5b8a;
+    border-right: 3px solid #1e5b8a;
+    padding-left: 16px;
+    padding-right: 16px;
 }
 
 header {
-    border-top: 2px solid #1e5b8a;
+    border-top: 3px solid #1e5b8a;
+    padding-top: 12px;
 }
 
 footer {
-    border-bottom: 2px solid #1e5b8a;
+    border-bottom: 3px solid #1e5b8a;
+    padding-bottom: 12px;
+    clear: both;
 }
